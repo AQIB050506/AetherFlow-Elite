@@ -165,17 +165,7 @@ class AdvancedVisualizer {
     setView(viewType) {
         this.switchView(viewType);
     }
-    resizeCanvas() {
-        const ratio = window.devicePixelRatio || 1;
-        const displayWidth = this.canvas.clientWidth || this.canvas.offsetWidth;
-        const displayHeight = this.canvas.clientHeight || this.canvas.offsetHeight;
-        const width = Math.floor(displayWidth * ratio);
-        const height = Math.floor(displayHeight * ratio);
-        if (this.canvas.width !== width || this.canvas.height !== height) {
-            this.canvas.width = width;
-            this.canvas.height = height;
-        }
-    }
+   
 }
 
 // 2D Canvas Renderer
