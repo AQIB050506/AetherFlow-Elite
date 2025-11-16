@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AetherFlow Elite – Judges Demo</title>
+  <link rel="stylesheet" href="../src/ui/styles/main.css" />
+  <link rel="stylesheet" href="../src/ui/styles/animations.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <style>
+    /* Minimal helpers for demo overlay dots */
+    .step-dot { display:inline-block; width:10px; height:10px; border-radius:50%; background:#999; margin:0 4px; }
+    .step-dot.active { background:#667eea; box-shadow:0 0 8px rgba(102,126,234,.8); }
+  </style>
+</head>
+<body class="india-flag-bg">
+  <div class="container">
+    <header class="hero-section">
+      <div class="hero-content">
+        <h1 class="hero-title">🚦 AetherFlow Elite – Judges Demo</h1>
+        <p class="hero-subtitle">Automated presentation showcasing core features</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="startDemo()">Start Demo</button>
+          <a class="btn-secondary" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section id="simulationView" class="view active">
+        <div class="simulation-header">
+          <h2>Live Traffic Simulation</h2>
+        </div>
+        <div class="simulation-container">
+          <div class="visualization-panel">
+            <canvas id="trafficCanvas" width="1000" height="700"></canvas>
+          </div>
+          <div class="stats-panel">
+            <div class="real-time-stats">
+              <h3>📊 Real-time Analytics</h3>
+              <div class="stats-grid">
+                <div class="stat-card"><h4>Vehicle Count</h4><div id="vehicleCount" class="stat-value">0</div></div>
+                <div class="stat-card"><h4>Avg Wait Time</h4><div id="avgWaitTime" class="stat-value">0s</div></div>
+                <div class="stat-card"><h4>Efficiency</h4><div id="efficiency" class="stat-value">0%</div></div>
+                <div class="stat-card"><h4>CO2 Reduced</h4><div id="co2Reduced" class="stat-value">0kg</div></div>
+              </div>
+            </div>
+            <div class="ai-insights"><h3>🧠 AI Predictions</h3><div id="aiPredictions" class="predictions-list"></div></div>
+            <div class="blockchain-ledger"><h3>⛓️ Decision Ledger</h3><div id="ledgerEntries" class="ledger-list"></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../src/utils/helpers.js"></script>
+  <script src="../src/utils/network-simulator.js"></script>
+  <script src="../src/core/traffic-algorithms.js"></script>
+  <script src="../src/ai/predictive-ai.js"></script>
+  <script src="../src/blockchain/traffic-ledger.js"></script>
+  <script src="../src/features/emergency-priority.js"></script>
+  <script src="../src/core/simulation-engine.js"></script>
+  <script src="../src/visualization/advanced-viz.js"></script>
+  <script src="../src/analytics/performance-metrics.js"></script>
+  <script src="../src/demo/demo-orchestrator.js"></script>
+  <script>
+    window.addEventListener('load', () => {
+      window.aetherFlow = new AetherFlowEngine();
+      window.demoOrchestrator = new DemoOrchestrator();
+      // Auto-start to streamline judging flow
+      window.demoOrchestrator.startLiveDemo();
+    });
+    function startDemo(){ window.demoOrchestrator && window.demoOrchestrator.startLiveDemo(); }
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "aetherflow-elite",
+  "version": "1.0.0",
+  "description": "AI-Powered Adaptive Traffic Management System",
+  "main": "src/core/simulation-engine.js",
+  "scripts": {
+    "start": "live-server public --mount=/src:./src",
+    "dev": "live-server public --port=3000 --mount=/src:./src",
+    "build": "node build.js",
+    "demo": "live-server public --open=demo-orchestrator.html --mount=/src:./src"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0",
+    "three": "^0.158.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": ["ai", "traffic", "iot", "blockchain", "smart-city"],
+  "author": "Your Team Name",
+  "license": "MIT"
+}
