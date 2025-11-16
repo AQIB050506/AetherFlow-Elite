@@ -176,6 +176,7 @@ class AdvancedVisualizer {
             this.canvas.height = height;
         }
     }
+}
 
 // 2D Canvas Renderer
 class Canvas2DRenderer {
