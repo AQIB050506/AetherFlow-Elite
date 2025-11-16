@@ -28,6 +28,6 @@ AetherFlow Elite is a cutting-edge traffic management system that uses artificia
 ### Installation
 1. **Clone the repository**
    ```bash
-   https://github.com/AQIB050506/AetherFlow.git
+   https://github.com/AQIB050506/AetherFlow-Elite.git
    cd AetherFlow
    
